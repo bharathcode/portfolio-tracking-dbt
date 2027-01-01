@@ -1,0 +1,8 @@
+version:2
+sources:
+  - name: source_abc_bank
+    description: "This is the source for ABC Bank data"
+    database: PORTFOLIO_TRACKING
+    schema: SOURCE_DATA
+    tables:
+      - name: ABC_BANK_POSITION
